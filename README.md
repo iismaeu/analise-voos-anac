@@ -7,7 +7,7 @@
 
 ## Problema de negócio
 Companhias aéreas e aeroportos precisam identificar onde estão ocorrendo
-ineficiências operacionais — cancelamentos e gargalos logísticos —
+ineficiências operacionais cancelamentos e gargalos logísticos
 para melhorar a qualidade do serviço e reduzir custos.
 
 ## Perguntas respondidas
