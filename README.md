@@ -71,7 +71,7 @@ Os dados brutos foram tratados via VIEW no SQLite e Power Query no Power BI:
 2. **Maior cancelamento:** DWI com 71,9% seguida de IBE com 62,7%
 3. **Volume alto ≠ mais cancelamento:** TAM opera 23.731 voos com apenas 1,6% de cancelamento
 4. **Aeroporto crítico:** MDPC com 66% de cancelamento em 147 voos
-5. **9 rotas com 100% de cancelamento** — concentradas em rotas internacionais
+5. **9 rotas com 100% de cancelamento** - concentradas em rotas internacionais
 
 ## Como reproduzir
 ```bash
@@ -82,7 +82,7 @@ git clone https://github.com/iismaeu/analise-voos-anac
 3. Abra `powerbi/analise_voos_anac.pbix` no Power BI Desktop
 
 ## Autor
-**Ismael Gomes** — Tecnólogo em Banco de Dados (em andamento) · Descomplica  
+**Ismael Gomes** - Tecnólogo em Banco de Dados (em andamento) · Descomplica  
 Designer com 8 anos de experiência · Graduado em Design Digital pela FAM  
 Combinando análise de dados com visão de design para criar dashboards.
 
