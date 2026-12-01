@@ -17,7 +17,7 @@ para melhorar a qualidade do serviço e reduzir custos.
 - Quais aeroportos concentram mais problemas operacionais?
 
 ## Dataset
-- **Fonte:** ANAC — dados.anac.gov.br (VRA - Voos Regulares Ativos)
+- **Fonte:** ANAC - dados.anac.gov.br (VRA - Voos Regulares Ativos)
 - **Período:** Abril/2026
 - **Volume:** 80.384 registros
 - **Situações:** REALIZADO e CANCELADO
@@ -67,7 +67,7 @@ Os dados brutos foram tratados via VIEW no SQLite e Power Query no Power BI:
 ![Rotas](prints/processo/08_rotas_criticas.png)
 
 ## Principais insights
-1. **OTP médio:** 97,02% — KLM, CMP e ACA lideram com 100% de pontualidade
+1. **OTP médio:** 97,02% - KLM, CMP e ACA lideram com 100% de pontualidade
 2. **Maior cancelamento:** DWI com 71,9% seguida de IBE com 62,7%
 3. **Volume alto ≠ mais cancelamento:** TAM opera 23.731 voos com apenas 1,6% de cancelamento
 4. **Aeroporto crítico:** MDPC com 66% de cancelamento em 147 voos
