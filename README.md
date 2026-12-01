@@ -1,4 +1,4 @@
-# Análise de Eficiência Operacional — Companhias Aéreas Brasileiras
+# Análise de Eficiência Operacional: Companhias Aéreas Brasileiras
 
 ![SQL](https://img.shields.io/badge/SQL-SQLite-blue)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
